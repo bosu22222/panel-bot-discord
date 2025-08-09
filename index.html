@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Madness Panel</title>
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+<header>Madness Panel</header>
+
+<nav>
+  <button id="tabStatus" class="active">Status & Consola</button>
+  <button id="tabTickets">Tickete Active</button>
+</nav>
+
+<main>
+  <section id="statusSection" class="section active">
+    <div class="controls-container">
+      <h3>Control Bot</h3>
+      <button id="startBtn">Start Bot</button>
+      <button id="stopBtn">Stop Bot</button>
+      <button id="restartBtn">Restart Bot</button>
+      <div id="botStatusText">Incarcare status...</div>
+
+      <div id="fivem-status-card">
+        <div class="fivem-header">
+            <h4><i class="fas fa-server"></i> Server Status</h4>
+        </div>
+        <div class="fivem-info">
+            <p><strong>Server Name:</strong><br><span>Madness Antrenamente</span></p>
+            <p><strong>Server IP:</strong><br><span>cfx.re/1029e889</span></p>
+        </div>
+        <div class="fivem-stats">
+            <div>
+                <span class="stat-title">Server Status</span>
+                <span id="fivem-online-status" class="status-offline">Offline</span>
+            </div>
+            <div>
+                <span class="stat-title">Online Players</span>
+                <span id="fivem-players">N/A</span>
+            </div>
+            <div>
+                <span class="stat-title">Peak Players</span>
+                <span id="fivem-peak">N/A</span>
+            </div>
+        </div>
+      </div>
+    </div>
+    <div class="console-wrapper">
+      <h3>Consola Live</h3>
+      <div id="consoleContainer">
+        <pre id="consoleOutput">Conectare la server...</pre>
+      </div>
+    </div>
+  </section>
+
+  <section id="ticketsSection" class="section">
+    <h2>Tickete Active</h2>
+    <div id="ticketsContainer">Se incarca ticketele...</div>
+  </section>
+</main>
+
+<div id="notification-container"></div>
+<script src="script.js"></script>
+</body> 
+</html>
